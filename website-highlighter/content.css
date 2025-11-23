@@ -1,0 +1,42 @@
+/* content.css */
+#hs-save-bubble {
+  position: absolute;
+  z-index: 2147483647; /* highest possible */
+  display: none;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition: opacity 0.12s ease, transform 0.12s ease;
+  font-family: Arial, sans-serif;
+}
+
+#hs-bubble-inner {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  padding: 6px;
+  font-size: 13px;
+}
+
+#hs-save-bubble button {
+  background: #0b84ff;
+  color: #fff;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+#hs-save-bubble button#hs-cancel-btn {
+  background: transparent;
+  color: #333;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 2px 6px;
+  line-height: 1;
+  min-width: auto;
+}
